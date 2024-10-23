@@ -22,16 +22,18 @@ This project is an online bookstore offering a wide variety of books. Users can 
 
 ## Technologies:
 
--Front-end: HTML, CSS, JavaScript
-Back-end: Node.js (or another back-end framework)
-Database: MongoDB (or another database)
-Payment Gateway: Integration with Stripe/PayPal
-How to Use:
+### Front-end: HTML, CSS, JavaScript
+### Back-end: Node.js (or another back-end framework)
+### Database: MongoDB (or another database)
+### Payment Gateway: Integration with Stripe/PayPal
 
--Register or login.
-Browse books, add to cart, and proceed to checkout.
-Admins can log in to manage books via a dedicated interface.
+## How to Use:
 
--Admin Functions:
-Add new books with title, author, price, and category details.
-Edit or remove existing books from the store
+### user functions
+1-Register or login.
+2-Browse books, add to cart, and proceed to checkout.
+3-Admins can log in to manage books via a dedicated interface.
+
+### Admin Functions:
+-Add new books with title, author, price, and category details.
+-Edit or remove existing books from the store
